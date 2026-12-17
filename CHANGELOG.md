@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-17)
+
+- `plugin.json` now points at the listing icon, so the directory can show it
+- No change to the skill content
+
 ## 1.0.0 (2026-11-09)
 
 First public release of `medicai-integration`, submitted to Anthropic's directory.

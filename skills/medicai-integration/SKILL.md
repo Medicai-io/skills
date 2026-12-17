@@ -13,7 +13,7 @@ description: >
   cases and studies fit together, or whether their Medicai plan covers what they are building.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   author: Medicai
 ---
 

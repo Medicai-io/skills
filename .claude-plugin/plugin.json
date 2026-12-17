@@ -1,7 +1,7 @@
 {
   "name": "medicai",
   "displayName": "Medicai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build medical imaging features on Medicai, the cloud PACS and DICOM viewer platform: embed a radiology-grade viewer (works before you have an account), upload CT, MRI, X-ray and ultrasound studies, organize cases with reports, share with patients and doctors, react to webhooks. For developers, clinics and health-tech teams.",
   "author": {
     "name": "Medicai",
