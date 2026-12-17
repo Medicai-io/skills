@@ -7,6 +7,7 @@
     "name": "Medicai",
     "url": "https://www.medicai.io"
   },
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://www.medicai.io/products/medicai-api",
   "repository": "https://github.com/Medicai-io/skills",
   "documentationUrl": "https://github.com/Medicai-io/skills/blob/main/skills/medicai-integration/SKILL.md",
